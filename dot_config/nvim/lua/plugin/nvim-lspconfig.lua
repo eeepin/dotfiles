@@ -1,6 +1,6 @@
 vim.pack.add({ "https://github.com/neovim/nvim-lspconfig" })
 
-# lsp config for rust
+-- lsp config for rust
 vim.lsp.config("rust_analyzer", {
     settings = {
         ["rust-analyzer"] = {
