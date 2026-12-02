@@ -1,14 +1,15 @@
-#   Define $mod for different OS
 {{- $mod := "Control" }}
+{{- $decoration := "none" }}
 {{- if eq .chezmoi.os "darwin" }}
 {{- $mod = "Command" }}
+{{- $decoration = "Buttonless" }}
 {{- end }}
 
 # Window Configuration
 [window]
 startup_mode = "Windowed"
 opacity = 0.9
-decorations = "none"
+decorations = "{{ $decoration }}"
 
 # Terminal Configuration
 [terminal]
