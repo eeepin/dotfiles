@@ -23,45 +23,12 @@ size = 16.0
 family = "Maple Mono NR NF CN"
 
 # Key Bindings Configuration
+{{- if eq .chezmoi.os "darwin" }}
 [[keyboard.bindings]]
-action = "ToggleViMode"
-key = "Space"
-mods = "Control | Shift"
-
-[[keyboard.bindings]]
-action = "Paste"
-key = "V"
-mods = "Control | Shift"
-
-[[keyboard.bindings]]
-action = "Copy"
-key = "C"
-mods = "Control | Shift"
-
-[[keyboard.bindings]]
-action = "Hide"
-key = "H"
-mods = "Super | Control"
-
-[[keyboard.bindings]]
-action = "Minimize"
-key = "-"
-mods = "Super | Control"
-
-[[keyboard.bindings]]
-action = "Quit"
-key = "Q"
-mods = "Super | Control"
-
-[[keyboard.bindings]]
-action = "ToggleFullscreen"
+action = "ToggleSimpleFullscreen"
 key = "F"
-mods = "Super | Control"
-
-[[keyboard.bindings]]
-action = "CreateNewWindow"
-key = "N"
-mods = "Super | Control"
+mods = "Command | Control | Shift"
+{{- end }}
 
 [[keyboard.bindings]]
 action = "DecreaseFontSize"
