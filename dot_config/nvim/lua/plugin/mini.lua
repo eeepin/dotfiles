@@ -40,7 +40,6 @@ clue.setup({
         { mode = 'n', keys = '<leader>q', desc = '+Quit/Session' },
         { mode = 'n', keys = '<leader>u', desc = '+Ui' },
         { mode = 'n', keys = '<leader>w', desc = '+Windows' },
-        { mode = 'n', keys = '<leader>x', desc = '+Diagnostics/Quickfix' },
         { mode = 'n', keys = '<leader><tab>', desc = '+Tabs' },
         clue.gen_clues.square_brackets(),
         clue.gen_clues.builtin_completion(),

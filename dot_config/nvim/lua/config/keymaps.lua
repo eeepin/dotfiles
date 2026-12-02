@@ -38,14 +38,14 @@ map("n", "<leader>fn", "<cmd>enew<cr>", { desc = "New File" })
 map("n", "<leader>fe", "<CMD>Oil .<CR>", { desc = "Open file explorer" })
 map("n", "<leader>f", ":Pick files<CR>", { desc = "Open file picker" })
 -- location list
-map("n", "<leader>xl", function()
+map("n", "<leader>ll", function()
   local success, err = pcall(vim.fn.getloclist(0, { winid = 0 }).winid ~= 0 and vim.cmd.lclose or vim.cmd.lopen)
   if not success and err then
     vim.notify(err, vim.log.levels.ERROR)
   end
 end, { desc = "Location List" })
 -- quickfix list
-map("n", "<leader>xq", function()
+map("n", "<leader>lq", function()
   local success, err = pcall(vim.fn.getqflist({ winid = 0 }).winid ~= 0 and vim.cmd.cclose or vim.cmd.copen)
   if not success and err then
     vim.notify(err, vim.log.levels.ERROR)
