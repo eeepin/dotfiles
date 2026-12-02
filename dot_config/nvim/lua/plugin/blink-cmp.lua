@@ -25,7 +25,7 @@ require('blink.cmp').setup({
       preset = "enter",
       ["<Tab>"] = { "select_next", "fallback" },
       ["<S-Tab>"] = { "select_prev", "fallback" },
-      ["<C-D>"] = { "show_documentation", "hide_documentation", "fallback" },
+      ["<C-S-space>"] = { "show_documentation", "hide_documentation", "fallback" },
       ["<C-space>"] = { "show", "hide", "fallback" },
       ["<C-y>"] = { "select_and_accept" },
     },
