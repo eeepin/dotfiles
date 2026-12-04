@@ -28,5 +28,24 @@ require('blink.cmp').setup({
       ['<C-k>'] = { 'show_signature', 'hide_signature', 'fallback' },
       ["<C-space>"] = { "show", "show_documentation", "hide_documentation" },
       ["<C-y>"] = { "select_and_accept" },
+      ["<C-l>"] = {
+        "snippet_forward",
+        function()
+          local row, col = unpack(
+            vim.api.nvim_win_get_cursor(0)
+          )
+          local line = vim.api.nvim_get_current_line()
+          local pos = line:find("[%)%]%}\"']", col + 1)
+          if pos then
+            vim.api.nvim_win_set_cursor(0, { row, pos })
+            return true
+          end
+        end,
+        "fallback",
+      },
+      ["<C-h>"] = {
+        "snippet_backward",
+        "fallback",
+      },
     },
 })
