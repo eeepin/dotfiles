@@ -1,5 +1,9 @@
 vim.pack.add({ "https://github.com/nvim-mini/mini.nvim" })
-require('mini.basics').setup()
+require('mini.basics').setup({
+    mappings = {
+        move_with_alt = true,
+    }
+})
 require('mini.surround').setup()
 local clue = require('mini.clue')
 clue.setup({
