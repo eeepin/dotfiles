@@ -104,7 +104,7 @@ map("n", "<leader><tab>]", "<cmd>tabnext<cr>", { desc = "Next Tab" })
 map("n", "<leader><tab>d", "<cmd>tabclose<cr>", { desc = "Close Tab" })
 map("n", "<leader><tab>[", "<cmd>tabprevious<cr>", { desc = "Previous Tab" })
 -- lazygit
-map("n", "<leader>gg", "<cmd>LazyGit<cr>", { desc = "Open LazyGit" })
+map("n", "<leader>g", "<cmd>LazyGit<cr>", { desc = "Open LazyGit" })
 -- lsp
 map("n", "<leader>lf", function() vim.lsp.buf.format() end, { desc = "Format" })
 map("n", "<leader>lr", vim.lsp.buf.rename, { desc = "Rename symbol" })
