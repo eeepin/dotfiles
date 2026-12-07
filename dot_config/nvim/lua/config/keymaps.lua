@@ -35,8 +35,9 @@ map("n", "gcO", "O<esc>Vcx<esc><cmd>normal gcc<cr>fxa<bs>", { desc = "Add Commen
 -- files
 map({ "i", "x", "n", "s" }, "<C-s>", "<cmd>w<cr><esc>", { desc = "Save File" })
 map("n", "<leader>fn", "<cmd>enew<cr>", { desc = "New File" })
-map("n", "<leader>fe", "<CMD>Oil .<CR>", { desc = "Open file explorer" })
-map("n", "<leader>f", ":Pick files<CR>", { desc = "Open file picker" })
+map("n", "<leader>e", "<CMD>Oil --float .<CR>", { desc = "Open file explorer" })
+map("n", "<leader>ff", ":Pick files<CR>", { desc = "Find files" })
+map("n", "<leader>fg", ":Pick grep_live<CR>", { desc = "Find greps" })
 -- location list
 map("n", "<leader>ll", function()
   local success, err = pcall(vim.fn.getloclist(0, { winid = 0 }).winid ~= 0 and vim.cmd.lclose or vim.cmd.lopen)
@@ -89,7 +90,7 @@ map("n", "<leader>w<Down>", "<cmd>resize -2<cr>", { desc = "Decrease Window Heig
 map("n", "<leader>w<Left>", "<cmd>vertical resize -2<cr>", { desc = "Decrease Window Width" })
 map("n", "<leader>w<Right>", "<cmd>vertical resize +2<cr>", { desc = "Increase Window Width" })
 -- buffers
-map("n", "<leader>b", ":Pick buffers<CR>", { desc = "Open buffer picker" })
+map("n", "<leader>fb", ":Pick buffers<CR>", { desc = "Find buffers" })
 map("n", "<leader>bh", "<cmd>bprevious<cr>", { desc = "Prev Buffer" })
 map("n", "<leader>bl", "<cmd>bnext<cr>", { desc = "Next Buffer" })
 map("n", "<leader>bb", "<cmd>e #<cr>", { desc = "Switch to Other Buffer" })
