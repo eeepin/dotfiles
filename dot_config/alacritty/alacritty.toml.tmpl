@@ -10,6 +10,9 @@
 startup_mode = "Windowed"
 opacity = 0.9
 decorations = "{{ $decoration }}"
+{{- if eq .chezmoi.os "darwin" }}
+{{- option_as_alt = "OnlyRight" }}
+{{- end }}
 
 # Terminal Configuration
 [terminal]
